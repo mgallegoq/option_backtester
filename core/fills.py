@@ -6,7 +6,6 @@ from typing import Any, Literal
 
 from option_pricing_module.contracts import OptionContract
 
-
 FillSide = Literal["buy", "sell"]
 
 
@@ -28,8 +27,7 @@ def _validate_side(side: str) -> None:
 def _validate_type(type_expected: type, value: Any, name: str) -> None:
     if not isinstance(value, type_expected):
         raise TypeError(
-            f"{name} must be {type_expected.__name__}, "
-            f"got {type(value).__name__}"
+            f"{name} must be {type_expected.__name__}, " f"got {type(value).__name__}"
         )
 
 
